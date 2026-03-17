@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LibTrack | Library Manager</title>
+    <link rel="stylesheet" href="lib.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <h1>Lib<span>Track</span></h1>
+            <p id="stats">Total Books: <span id="total-count">0</span></p>
+        </div>
+    </nav>
+
+    <div class="container main-layout">
+        <aside class="add-book-section">
+            <h3>Add New Book</h3>
+            <input type="text" id="bookTitle" placeholder="Book Title">
+            <input type="text" id="bookAuthor" placeholder="Author Name">
+            <button onclick="addNewBook()" class="btn-add">Add to Library</button>
+        </aside>
+
+        <section class="inventory-section">
+            <h2>Current Inventory</h2>
+            <div class="book-grid" id="book-grid">
+                </div>
+        </section>
+    </div>
+
+    <script src="lib.js"></script>
+</body>
+</html>
